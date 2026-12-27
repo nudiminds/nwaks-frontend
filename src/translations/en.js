@@ -556,7 +556,7 @@ const en = {
 
   communityAward: {
     title: "The NWAKS® Community Award – 2026: Pedal It Forward ",
-    description1: ": Pedal It Forward NWA, founded by local cycling enthusiasts in Northwest Arkansas, has transformed a simple bike donation initiative into a remarkable community movement. ",
+    description1: "Pedal It Forward NWA, founded by local cycling enthusiasts in Northwest Arkansas, has transformed a simple bike donation initiative into a remarkable community movement. ",
     description2: "Since 2014, the organization has donated over 15,500 bicycles to individuals in need, spreading joy, freedom, and mobility throughout the community. ",
  description3: " NWAKS proudly recognizes their outstanding contribution to making a positive difference in society.",
     imageCaption: "2026 Community Award Ceremony"
