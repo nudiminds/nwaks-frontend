@@ -60,6 +60,7 @@ export default function CommunityAwards() {
         <div className="space-y-4 text-charcoal text-base md:text-lg leading-relaxed">
           <p>{t.communityAwards.awards[2026].communityAward.description1}</p>
           <p>{t.communityAwards.awards[2026].communityAward.description2}</p>
+          <p>{t.communityAwards.awards[2026].communityAward.description3}</p>
         </div>
       </div>
     </div>
@@ -86,6 +87,7 @@ export default function CommunityAwards() {
         <div className="space-y-4 text-charcoal text-base md:text-lg leading-relaxed">
           <p>{t.communityAwards.awards[2026].volunteerAward.description1}</p>
           <p>{t.communityAwards.awards[2026].volunteerAward.description2}</p>
+          <p>{t.communityAwards.awards[2026].volunteerAward.description3}</p>
         </div>
       </div>
     </div>
