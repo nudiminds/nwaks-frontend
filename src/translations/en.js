@@ -556,17 +556,17 @@ const en = {
 
   communityAward: {
     title: "The NWAKS® Community Award – 2026: Pedal It Forward ",
-    description1: ": Pedal It Forward NWA, founded by local cycling enthusiasts in Northwest Arkansas, has transformed a simple bike donation initiative into a remarkable community movement. Since 2014, ",
-    description2: "the organization has donated over 15,500 bicycles to individuals in need, spreading joy, freedom, and mobility throughout the community. NWAKS proudly recognizes their outstanding ",
- description3: "contribution to making a positive difference in society.",
+    description1: ": Pedal It Forward NWA, founded by local cycling enthusiasts in Northwest Arkansas, has transformed a simple bike donation initiative into a remarkable community movement. ",
+    description2: "Since 2014, the organization has donated over 15,500 bicycles to individuals in need, spreading joy, freedom, and mobility throughout the community. ",
+ description3: " NWAKS proudly recognizes their outstanding contribution to making a positive difference in society.",
     imageCaption: "2026 Community Award Ceremony"
   },
 
   volunteerAward: {
     title: "The NWAKS® Volunteer Excellence Award – 2026: NWA Kannada Shale",
-    description1: "NWA Kannada Shaale, established in 2020 with just 20 students, has grown into an online Kannada school that has educated and empowered over 50 children to stay connected to their language ",
-    description2: "and culture, following Kannada Academy standards. NWAKS proudly recognizes its dedicated teachers for their selfless service, commitment, and valuable contribution to preserving ",
-     description3:"and promoting Kannada among the next generation. Mr. Nataraj Siddalingappa received the award on behalf of Kannada Shaale.",
+    description1: "NWA Kannada Shaale, established in 2020 with just 20 students, has grown into an online Kannada school that has educated and empowered over 50 children to stay connected to their language and culture following Kannada Academy standards. ",
+    description2: "NWAKS proudly recognizes its dedicated teachers for their selfless service, commitment and valuable contribution to preserving and promoting Kannada among the next generation. ",
+     description3:"Mr. Nataraj Siddalingappa received the award on behalf of Kannada Shaale.",
     imageCaption: "2026 Volunteer Excellence Award Ceremony"
   }
 },
