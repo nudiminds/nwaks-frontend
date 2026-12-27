@@ -13,7 +13,7 @@ export default function Rajyothsava() {
   }
 
   const highlights = t.rajyothsava.highlights
-  const stats = t.rajyothsava["2025"].stats
+  const stats = t.rajyothsava["2026"].stats
 
   return (
     <div className="bg-background">
@@ -59,14 +59,14 @@ export default function Rajyothsava() {
           </div>
         </section>
 
-        {/* 2025 SECTION */}
+        {/* 2026 SECTION */}
         <section className="bg-white rounded-3xl shadow-lg p-12 space-y-10">
           <h2 className="font-heading text-3xl text-primary text-center">
-            {t.rajyothsava["2025"].title}
+            {t.rajyothsava["2026"].title}
           </h2>
 
           <p className="text-charcoal text-lg leading-relaxed text-center max-w-4xl mx-auto">
-            {t.rajyothsava["2025"].description}
+            {t.rajyothsava["2026"].description}
           </p>
 
           {/* STATISTICS */}
