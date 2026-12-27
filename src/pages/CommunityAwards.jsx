@@ -2,6 +2,8 @@ import { Award } from "lucide-react"
 import { useLanguage } from "../context/LanguageContext"
 import award20251 from "../assets/awards/2025-1.png"
 import award20252 from "../assets/awards/2025-2.png"
+import award20261 from "../assets/awards/2026-1.png"
+import award20262 from "../assets/awards/2026-2.png"
 import award2024 from "../assets/awards/2024.png"
 import award2023 from "../assets/awards/2023.png"
 import award2022 from "../assets/awards/2022.png"
@@ -25,6 +27,71 @@ export default function CommunityAwards() {
 
       <div className="container mx-auto px-4 sm:px-6 lg:px-8 max-w-8xl py-16 md:py-24 space-y-16 md:space-y-24">
         
+        {/* 2026 AWARDS */}
+<section className="bg-white rounded-3xl shadow-lg p-6 md:p-12">
+  <div className="flex items-center gap-3 md:gap-4 mb-8 md:mb-12">
+    <Award className="text-secondary flex-shrink-0" size={36} />
+    <h2 className="font-heading text-2xl md:text-3xl text-primary">
+      {t.communityAwards.awards[2026].title}
+    </h2>
+  </div>
+
+  <div className="space-y-12 md:space-y-16">
+
+    {/* Community Award */}
+    <div className="flex flex-col md:flex-row gap-8 md:gap-12 items-start">
+      <div className="md:w-2/5 w-full">
+        <div className="aspect-video overflow-hidden rounded-xl shadow-md bg-gray-50 flex items-center justify-center">
+          <img
+            src={award20261}
+            alt={t.communityAwards.awards[2026].communityAward.imageCaption}
+            className="w-full h-full object-contain"
+          />
+        </div>
+        <p className="text-sm text-gray-500 text-center mt-2">
+          {t.communityAwards.awards[2026].communityAward.imageCaption}
+        </p>
+      </div>
+
+      <div className="md:w-3/5 w-full space-y-4">
+        <h3 className="font-heading text-xl md:text-2xl text-accent">
+          {t.communityAwards.awards[2026].communityAward.title}
+        </h3>
+        <div className="space-y-4 text-charcoal text-base md:text-lg leading-relaxed">
+          <p>{t.communityAwards.awards[2026].communityAward.description1}</p>
+          <p>{t.communityAwards.awards[2026].communityAward.description2}</p>
+        </div>
+      </div>
+    </div>
+
+    {/* Volunteer Award */}
+    <div className="flex flex-col md:flex-row-reverse gap-8 md:gap-12 items-start">
+      <div className="md:w-2/5 w-full">
+        <div className="aspect-video overflow-hidden rounded-xl shadow-md bg-gray-50 flex items-center justify-center">
+          <img
+            src={award20262}
+            alt={t.communityAwards.awards[2026].volunteerAward.imageCaption}
+            className="w-full h-full object-contain"
+          />
+        </div>
+        <p className="text-sm text-gray-500 text-center mt-2">
+          {t.communityAwards.awards[2026].volunteerAward.imageCaption}
+        </p>
+      </div>
+
+      <div className="md:w-3/5 w-full space-y-4">
+        <h3 className="font-heading text-xl md:text-2xl text-accent">
+          {t.communityAwards.awards[2026].volunteerAward.title}
+        </h3>
+        <div className="space-y-4 text-charcoal text-base md:text-lg leading-relaxed">
+          <p>{t.communityAwards.awards[2026].volunteerAward.description1}</p>
+          <p>{t.communityAwards.awards[2026].volunteerAward.description2}</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
         {/* 2025 AWARDS */}
         <section className="bg-white rounded-3xl shadow-lg p-6 md:p-12">
           <div className="flex items-center gap-3 md:gap-4 mb-8 md:mb-12">
